@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>戰棋穩前四操作手冊</title>
-<meta name="claude:search" content="聯盟戰棋 S19 19.2B 版（稜鏡巡演）操作手冊，目標穩定前四。十一套陣容各一頁：艾希、希格斯、燼、賈克斯、汎、吉茵珂絲、重裝悠咪、迅捷先鋒凱爾、姬亞娜、阿璃悠咪、兔兔牛牛歐羅拉。陣容頁有轉場流程、解鎖條件、分階段場面與羈絆數、站法棋盤圖、裝備與合成零件（用文字和顏色標示，不用認圖示），部分頁有數據面板和可複製的陣容代碼。首頁有 19.2B 熱修重點、兩種來源的前四率對照和職業賽成績。另有裝備合成查詢頁與每回合守則。大字版面，適合打遊戲時放旁邊對照。">
+<meta name="claude:search" content="聯盟戰棋 S19 19.2B 版（稜鏡巡演）操作手冊，目標穩定前四。十二套陣容各一頁：艾希、希格斯、燼、賈克斯、汎、吉茵珂絲、重裝悠咪、迅捷先鋒凱爾、達瑞文凱莎（IllBeats 徽章）、姬亞娜、阿璃悠咪、兔兔牛牛歐羅拉。陣容頁有轉場流程、解鎖條件、分階段場面與羈絆數、站法棋盤圖、裝備與合成零件（用文字和顏色標示，不用認圖示），部分頁有數據面板和可複製的陣容代碼。首頁有 19.2B 熱修重點、兩種來源的前四率對照和職業賽成績。另有裝備合成查詢頁與每回合守則。大字版面，適合打遊戲時放旁邊對照。">
 <style>
 /* VOICE: 教練的戰術板，短句、大字、一眼看懂
    IDEA: 巡演後台的演出流程表，每套陣容依階段往下走
@@ -15,7 +15,7 @@
 :root{color-scheme:light dark;
 --bg:light-dark(#f4f5f7,#111317);--card:light-dark(#ffffff,#1b1e24);--line:light-dark(#d9dce2,#2c3038);
 --ink:light-dark(#121417,#f2f3f5);--mute:light-dark(#4b5160,#a9afbb);
---ashe:light-dark(#0a6fc2,#5cb8ff);--ziggs:light-dark(#c2177a,#ff6fbf);--jhin:light-dark(#9c1f2f,#ff7a88);--jax:light-dark(#7a5a00,#f0c040);--vayne:light-dark(#5b3fb0,#b39dff);--jinx:light-dark(#0b6f7d,#4fd6e8);--qiyana:light-dark(#a84a00,#ffa24d);--ahri:light-dark(#3a49b8,#9fb0ff);--aurora:light-dark(#4a6f00,#b9e05a);--yuumi:light-dark(#b0451a,#ffb086);--kayle:light-dark(#8d1b9e,#e58cff);--base:light-dark(#2b7a3d,#6fd98a);
+--ashe:light-dark(#0a6fc2,#5cb8ff);--ziggs:light-dark(#c2177a,#ff6fbf);--jhin:light-dark(#9c1f2f,#ff7a88);--jax:light-dark(#7a5a00,#f0c040);--vayne:light-dark(#5b3fb0,#b39dff);--jinx:light-dark(#0b6f7d,#4fd6e8);--qiyana:light-dark(#a84a00,#ffa24d);--ahri:light-dark(#3a49b8,#9fb0ff);--aurora:light-dark(#4a6f00,#b9e05a);--yuumi:light-dark(#b0451a,#ffb086);--kayle:light-dark(#8d1b9e,#e58cff);--draven:light-dark(#6b5433,#dcc29a);--base:light-dark(#2b7a3d,#6fd98a);
 --warn:light-dark(#b3261e,#ff8a80);--gold:light-dark(#9a6b00,#f5c451)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -136,7 +136,7 @@ th{background:var(--line);font-weight:900}
 #ashe{--c:var(--ashe)}#ziggs{--c:var(--ziggs)}#jhin{--c:var(--jhin)}#jax{--c:var(--jax)}#vayne{--c:var(--vayne)}#start,#basics,#craft{--c:var(--base)}
 #tabs a[href="#ashe"]{--c:var(--ashe)}#tabs a[href="#ziggs"]{--c:var(--ziggs)}#tabs a[href="#jhin"]{--c:var(--jhin)}#tabs a[href="#jax"]{--c:var(--jax)}#tabs a[href="#vayne"]{--c:var(--vayne)}#tabs a[href="#start"],#tabs a[href="#basics"],#tabs a[href="#craft"]{--c:var(--base)}
 #jinx,#tabs a[href="#jinx"]{--c:var(--jinx)}
-#qiyana,#tabs a[href="#qiyana"]{--c:var(--qiyana)}#ahri,#tabs a[href="#ahri"]{--c:var(--ahri)}#aurora,#tabs a[href="#aurora"]{--c:var(--aurora)}#yuumi,#tabs a[href="#yuumi"]{--c:var(--yuumi)}#kayle,#tabs a[href="#kayle"]{--c:var(--kayle)}
+#qiyana,#tabs a[href="#qiyana"]{--c:var(--qiyana)}#ahri,#tabs a[href="#ahri"]{--c:var(--ahri)}#aurora,#tabs a[href="#aurora"]{--c:var(--aurora)}#yuumi,#tabs a[href="#yuumi"]{--c:var(--yuumi)}#kayle,#tabs a[href="#kayle"]{--c:var(--kayle)}#draven,#tabs a[href="#draven"]{--c:var(--draven)}
 .code{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}.code code{font-size:15px;overflow-wrap:anywhere;background:var(--bg);border-radius:8px;padding:4px 8px}
 .code button{min-height:44px;padding:4px 16px;border-radius:12px;border:2px solid var(--c);background:var(--card);color:var(--c);font:inherit;font-weight:900;font-size:17px;cursor:pointer}
 .box h3 small{font-size:15px;color:var(--mute)}
@@ -220,6 +220,7 @@ th{background:var(--line);font-weight:900}
 <a href="#aurora"><img src="img/aurora.jpg" alt=""><kbd>E</kbd>歐羅拉</a>
 <a href="#yuumi"><img src="img/yuumi.jpg" alt=""><kbd>R</kbd>悠咪</a>
 <a href="#kayle"><img src="img/kayle.jpg" alt=""><kbd>T</kbd>凱爾</a>
+<a href="#draven"><img src="img/draven.jpg" alt=""><kbd>Y</kbd>達瑞文</a>
 <a href="#craft"><img src="img/c_sword.png" alt=""><kbd>8</kbd>合裝備</a>
 <a href="#basics"><kbd>9</kbd>每回合守則</a>
 </nav>
@@ -238,6 +239,7 @@ th{background:var(--line);font-weight:900}
 <a href="#aurora" style="--c:var(--aurora)"><div class="faces"><img src="img/aurora.jpg" alt="歐羅拉"><img src="img/alistar.jpg" alt="亞歷斯塔"><img src="img/pyke.jpg" alt="派克"></div><h3>兔兔牛牛 歐羅拉</h3><p>裝備多，錢夠解鎖<b>派克</b>（打完身上 85 塊）</p><p>→ 4-2 上 8 級</p></a>
 <a href="#yuumi" style="--c:var(--yuumi)"><div class="faces"><img src="img/yuumi.jpg" alt="悠咪"><img src="img/zac.jpg" alt="札克"><img src="img/taliyah.jpg" alt="塔莉雅"></div><h3>重裝戰士 悠咪＋塔莉雅</h3><p>重裝戰士來得順，手上有<b>劍、淚、杖、手套</b>，阿璃又有人搶</p><p>→ 存錢衝 8 級，4-2 大 D</p></a>
 <a href="#kayle" style="--c:var(--kayle)"><div class="faces"><img src="img/kayle.jpg" alt="凱爾"><img src="img/yorick.jpg" alt="約瑞科"><img src="img/mel.jpg" alt="梅爾"></div><h3>迅捷先鋒 凱爾</h3><p>前期有<b>歐拉夫、吶兒、卡爾瑟斯</b>撐血，手上有<b>杖、弓、手套</b></p><p>→ 存錢衝 8 級，4-2 大 D</p></a>
+<a href="#draven" style="--c:var(--draven)"><div class="faces"><img src="img/draven.jpg" alt="達瑞文"><img src="img/kaisa.jpg" alt="凱莎"><img src="img/braum.jpg" alt="布郎姆"></div><h3>IllBeats 達瑞文＋凱莎</h3><p>一直出<b>達瑞文、布郎姆、伊羅旖</b>，有 <b>IllBeats 徽章</b>更好</p><p>→ 3-5 升 7 級慢 D</p></a>
 </div>
 <div class="box"><h3>選陣三步驟</h3><ul>
 <li><b>2-1 前</b>：零件能合就合，坦裝最不會錯。不會合看<a href="#craft">合裝備</a>頁。</li>
@@ -260,10 +262,11 @@ th{background:var(--line);font-weight:900}
 <tr><td><a href="#jax" style="color:inherit">賈克斯</a></td><td><span class="num" style="--c:var(--jax)">52%</span> 4.34</td><td><span class="num" style="--c:var(--jax)">52%</span> 4.36</td></tr>
 <tr><td><a href="#jinx" style="color:inherit">Ionic 吉茵珂絲</a></td><td><span class="num" style="--c:var(--jinx)">48%</span> 4.52</td><td><span class="num" style="--c:var(--jinx)">50%</span> 4.45</td></tr>
 <tr><td><a href="#kayle" style="color:inherit">迅捷先鋒 凱爾</a></td><td><span class="num" style="--c:var(--kayle)">—</span></td><td><span class="num" style="--c:var(--kayle)">55%</span> 4.29 <small>（12/27 抓）</small></td></tr>
+<tr><td><a href="#draven" style="color:inherit">達瑞文＋凱莎</a></td><td><span class="num" style="--c:var(--draven)">—</span></td><td><span class="num" style="--c:var(--draven)">56%</span> 4.13 <small>（LUM.GG，1/1 更新）</small></td></tr>
 <tr><td><a href="#ahri" style="color:inherit">阿璃＋悠咪</a></td><td><span class="num" style="--c:var(--ahri)">—</span></td><td><span class="num" style="--c:var(--ahri)">51%</span> 4.41</td></tr>
 <tr><td><a href="#yuumi" style="color:inherit">重裝悠咪＋塔莉雅</a></td><td><span class="num" style="--c:var(--yuumi)">—</span></td><td><span class="num" style="--c:var(--yuumi)">50%</span> 4.52 <small>（12/26 抓）</small></td></tr>
 <tr><td><a href="#ziggs" style="color:inherit">希格斯</a></td><td><span class="num" style="--c:var(--ziggs)">—</span></td><td><span class="num" style="--c:var(--ziggs)">46%</span> 4.67</td></tr></tbody></table>
-<p class="hint" style="margin-top:8px">影片的數字是 MetaTFT 畫面；「—」是影片沒拍到。OP.GG 是 12/20 抓的，<b>還包含熱修前的場次</b>，所以<b>艾希</b>兩邊差很多：OP.GG 排第一，影片說先別碰。想玩艾希，過兩天再看一次數字。<b>重裝悠咪</b>是 12/26 抓的，同一天阿璃＋悠咪是 50%、4.47，兩套差不多。<b>凱爾</b>是 12/27 抓的，跟其他列日期不同；影片講凱爾的數字放在<a href="#kayle">凱爾分頁</a>。</p>
+<p class="hint" style="margin-top:8px">影片的數字是 MetaTFT 畫面；「—」是影片沒拍到。OP.GG 是 12/20 抓的，<b>還包含熱修前的場次</b>，所以<b>艾希</b>兩邊差很多：OP.GG 排第一，影片說先別碰。想玩艾希，過兩天再看一次數字。<b>重裝悠咪</b>是 12/26 抓的，同一天阿璃＋悠咪是 50%、4.47，兩套差不多。<b>凱爾</b>是 12/27 抓的，跟其他列日期不同；影片講凱爾的數字放在<a href="#kayle">凱爾分頁</a>。<b>達瑞文＋凱莎</b>是 LUM.GG 白金以上的數字，網站和日期都跟其他列不同，不能直接比高低。</p>
 <div class="box"><h3>手冊沒有分頁、但影片有講的陣容 <small>啵緹 12/19 影片</small></h3><ul>
 <li><b>古風 剎雅</b>（吃雞 18.5%、平均 4.26）：看 3-5 前有沒有剎雅，有才好解鎖悟空、珍娜。看牌才玩。</li>
 <li><b>姍娜</b>（平均 4.52）：3 隻 True Damage 開局是好選擇。</li>
@@ -735,6 +738,63 @@ th{background:var(--line);font-weight:900}
 <li>斯米奇來之前，心鋼之聲那隻不要先換掉，羈絆會掉回 8 個。</li>
 <li>姬亞娜、伊芙琳會威脅凱爾，開打前先看對手有沒有（手冊的判斷）。</li></ul></div>
 </section>
+<section id="draven" hidden>
+<h1>IllBeats 達瑞文＋凱莎</h1>
+<p class="lead">7 級慢 D，追<b>達瑞文、布郎姆、凱莎三星</b>。有 <b>IllBeats 徽章就給凱莎</b>，5 級就能開 IllBeats 4。</p>
+<div class="tags"><span class="tag">打法 <b>7 級慢 D</b></span><span class="tag">平均名次 <b>4.13</b></span><span class="tag">前四率 <b>56%</b></span><span class="tag">吃雞率 <b>16.2%</b></span></div>
+<div class="jump"><a href="#draven" data-go="draven-pro">流程</a><a href="#draven" data-go="draven-d">慢 D</a><a href="#draven" data-go="draven-sv">階段</a><a href="#draven" data-go="draven-bd">站法</a><a href="#draven" data-go="draven-it">裝備</a></div>
+<div class="box"><h3>先看數字 <small>單人積分 19.2b</small></h3><ul>
+<li>LUM.GG 白金以上（1/1 更新）：平均 <b>4.13</b>、前四 <b>56%</b>，約 66.9 萬場。</li>
+<li>這是整套的平均，<b>多數人沒有徽章</b>。「凱莎帶徽章」單獨的勝率沒查到。</li>
+<li><b>布郎姆三星跟主C一樣重要</b>：三星平均 3.12 名，停在二星 5.65 名（PivotTFT 翡翠以上）。</li></ul></div>
+<div class="box"><h3>徽章為什麼給凱莎</h3><ul>
+<li>伊羅旖、布郎姆、達瑞文＋凱莎 ＝ <b>IllBeats 4</b>，不用等悠咪。</li>
+<li>混音器的加成，IllBeats 英雄拿全部，其他人只拿一半。物攻點 10 時，凱莎從 <b>21% 變 42%</b>（Blitz）。</li>
+<li>徽章 ＝ <b>金鏟鏟＋巨人腰帶</b>；「Illbeats 之冠」「Illbeats 之環」也會直接送一個。</li>
+<li><b>沒有徽章</b>：7 級是 IllBeats 3，一樣能玩；9 級補<b>悠咪</b>開到 4，凱莎第三件做紅Buff。</li></ul></div>
+<div class="box"><h3>混音器怎麼調 <small>IllBeats 4 有 18 分貝</small></h3><ul>
+<li>平常：<b>物攻 10、生命 8</b>。</li>
+<li>前排倒太快：改成<b>生命 10、物攻 8</b>。</li>
+<li>法強不要點，兩個主C都是物理傷害。</li></ul></div>
+<div class="pro" id="draven-pro"><h3>轉場流程 <small>PivotTFT 12/25</small></h3><ol>
+<li><b>2-1 升 4</b><span>達瑞文、伊羅旖、歐拉夫、吶兒</span></li>
+<li><b>2-5 升 5</b><span>補<b>布郎姆</b>，<b>凱莎</b>換掉吶兒；掛徽章就有 IllBeats 4</span></li>
+<li><b>3-2 升 6</b><span>補斯溫，存到 50 塊</span></li>
+<li><b>3-5 升 7</b><span>慢 D 追三星，<b>汎</b>解鎖就上場</span></li>
+<li><b>5-1 升 8</b><span>補<b>逆命</b> → 炫技射手 4；最晚 5-6</span></li>
+<li><b>9 級</b><span>補<b>銳兒</b>當坦</span></li></ol></div>
+<div class="box"><h3>解鎖汎</h3><ul>
+<li>7 級以上，場上搖滾樂、炫技射手英雄的<b>星數加起來有 5</b>。</li>
+<li>歐拉夫、斯溫、達瑞文、凱莎，<b>其中一隻二星就夠</b>（PivotTFT）。</li></ul></div>
+<div class="box" id="draven-d" style="scroll-margin-top:90px"><h3>慢 D 到什麼時候 <small>血量、金額是手冊的判斷</small></h3>
+<p class="hint"><b>達瑞文、布郎姆都三星就停手升 8。</b>凱莎差 1、2 張不用等。</p>
+<table><thead><tr><th>狀況</th><th>做法</th></tr></thead><tbody>
+<tr><td>血量 50 以上</td><td>只花超過 50 塊的部分</td></tr>
+<tr><td><b>血量低於 40</b></td><td><b>不存了</b>，D 到達瑞文、布郎姆三星</td></tr>
+<tr><td>某隻已有 7、8 張</td><td>可以花到剩 30 塊補滿 9 張</td></tr>
+<tr><td>5-1，還差 1～3 張</td><td>留在 7 級，直接 D 到出</td></tr>
+<tr><td>5-1，兩隻都差 4 張以上</td><td>多半被搶了：升 8 改玩<a href="#vayne">汎</a>，鬼索、最後耳語給她</td></tr></tbody></table></div>
+<h2 id="draven-sv">每個階段的場面</h2>
+<p class="hint">點階段切換（鍵盤 ← → 也可以）。紅色「新」＝這階段新加的棋子。5 級起的羈絆數<b>已經算進凱莎的徽章</b>。</p>
+<div class="sv" data-sv="draven"></div>
+<h2 id="draven-bd">站法</h2>
+<div data-bd="draven"></div>
+<h2 id="draven-it">裝備</h2>
+<p class="hint">每件裝備下面寫著用哪兩個零件合。先後（手冊的判斷）：<b>達瑞文兩件 → 布郎姆石像鬼磐核 → 凱莎鬼索 → 其他</b>。</p>
+<div class="items" data-items="draven"></div>
+<div class="box"><h3>裝備細節</h3><ul>
+<li><b>嗜血者給汎</b>（手冊的判斷）。還沒合就先別合：劍留給無盡之刃，篷留給石像鬼磐核。</li>
+<li>達瑞文沒有兩個淚，就用<b>精進之矛</b>代替藍Buff。</li>
+<li>伊羅旖、歐拉夫不用裝。</li></ul></div>
+<div class="box"><h3>另一種：阿姆姆版 <small>LUM.GG 1/1，平均 4.39、前四 51%</small></h3><ul>
+<li>阿姆姆來得多才玩：阿姆姆、布郎姆、古拉格斯、伊羅旖、達瑞文、凱莎（徽章）、汎，8 級加逆命。</li>
+<li>阿姆姆<b>旁邊不能有隊友</b>，開場才有額外雙防（三星 +55）。</li>
+<li>要追 4 隻三費三星，比較花錢。</li></ul></div>
+<div class="box warn"><h3>注意事項</h3><ul>
+<li><b>3-2 左右看一圈別人的板凳</b>，達瑞文、凱莎、布郎姆有人在收就要考慮換。</li>
+<li>三星做完前不要急著升 8，也不要把錢留到快死才花。</li>
+<li>雙人模式可以請隊友幫忙留這三隻。</li></ul></div>
+</section>
 <section id="craft" hidden>
 <h1>裝備怎麼合</h1>
 <p class="lead">點你手上的零件，下面列出它跟其他零件會合成什麼。</p>
@@ -790,25 +850,25 @@ th{background:var(--line);font-weight:900}
 <li>解鎖英雄出現後<b>早點買</b>，不買會越來越少出現。</li></ul></div>
 </section>
 
-<p class="foot">2026-12-27 更新：加「迅捷先鋒 凱爾」，勝率、節奏、解鎖條件、站位和裝備是 OP.GG 白金以上 19.2b（12/27 抓），徽章照羈絆表推算，標「手冊的判斷」的是手冊自己的意見；「影片怎麼說」是原本寫在首頁的啵緹 12/19 影片內容。其他陣容沒有更新。2026-12-26 更新：加「重裝戰士 悠咪＋塔莉雅」，整理自<a href="https://www.youtube.com/watch?v=t2AOen2N09U">手刃貓咪TFT 12/25 影片</a>（字幕和畫面；傷害、裝備名次是作者 maomiTFT 的數字），勝率和解鎖條件是 OP.GG 白金以上 19.2b（12/26 抓）。其他陣容沒有更新。2026-12-20 更新：<a href="https://www.youtube.com/watch?v=Q3w3IVjSfBU">啵緹 12/19 影片</a>（19.2B 熱修、K/DA Cup、MetaTFT 鑽石以上排行、站位與裝備）；OP.GG 白金以上近 72 小時（勝率、姬亞娜／阿璃／歐羅拉的場面與裝備、解鎖條件）。艾希、希格斯、燼、賈克斯、汎、吉茵珂絲的<b>面板和分階段場面還是 12/10～12/13 的資料</b>。先前資料：<a href="https://op.gg/zh-tw/tft/meta-trends/comps">OP.GG</a> 19.1c 白金以上（2026-12-10）、Mobalytics 羈絆與合成表、SeeMeta 解鎖條件、Gamewave 攻略、PTT LoL 板玩家心得、啵緹 YouTube 19.1D 影片（2026-12-09、12-10）；賈克斯分階段場面、裝備、神器取自 OP.GG 營運頁（2026-12-12，最近 72 小時白金以上）。站法：艾希、賈克斯取自啵緹影片，希格斯、燼取自 OP.GG。「國外高手影片怎麼說」整理自 OP.GG Youtuber 趨勢與 YouTube 的影片字幕（2026-12-13 讀）：艾希 ZorbTFT（DxwSUwV0crI）；希格斯 파동TV（slQJ_tSAOrg）、shurkou（XuxBY_KmZGo）；燼 구루루（jZeydouTnDo）、shurkou（8eo9Ab99jcU）；賈克斯 DongGeul（P1KtO69ysa4）、김루윈（G7VplGgksBc）；汎 JakeskiTFT（x9E1JNmMdAs）、구루（20bWKdvGRgY）、난몰라（Io9qbNBcnoc）。括號是 YouTube 影片代碼。每次改版後會變。</p>
+<p class="foot">2027-01-02 更新：加「IllBeats 達瑞文＋凱莎」，勝率是 <a href="https://lum.gg/zh-tw/tft/team/draven-trickshot">LUM.GG</a> 白金以上 19.2b（1/1 更新）；節奏、解鎖和裝備整理自 <a href="https://www.pivottft.com/comps/illbeats-draven-reroll/">PivotTFT</a>（12/25）；徽章和混音器整理自 <a href="https://blitz.gg/tft/articles/tft-set-19-illbeats-guide">Blitz</a>（12/16）；站位是 OP.GG 7 級場面，逆命、銳兒的位置是手冊補的。標「手冊的判斷」的是手冊自己的意見。另外補上歐羅拉頁銳兒的頭像，其他陣容沒有更新。2026-12-27 更新：加「迅捷先鋒 凱爾」，勝率、節奏、解鎖條件、站位和裝備是 OP.GG 白金以上 19.2b（12/27 抓），徽章照羈絆表推算，標「手冊的判斷」的是手冊自己的意見；「影片怎麼說」是原本寫在首頁的啵緹 12/19 影片內容。其他陣容沒有更新。2026-12-26 更新：加「重裝戰士 悠咪＋塔莉雅」，整理自<a href="https://www.youtube.com/watch?v=t2AOen2N09U">手刃貓咪TFT 12/25 影片</a>（字幕和畫面；傷害、裝備名次是作者 maomiTFT 的數字），勝率和解鎖條件是 OP.GG 白金以上 19.2b（12/26 抓）。其他陣容沒有更新。2026-12-20 更新：<a href="https://www.youtube.com/watch?v=Q3w3IVjSfBU">啵緹 12/19 影片</a>（19.2B 熱修、K/DA Cup、MetaTFT 鑽石以上排行、站位與裝備）；OP.GG 白金以上近 72 小時（勝率、姬亞娜／阿璃／歐羅拉的場面與裝備、解鎖條件）。艾希、希格斯、燼、賈克斯、汎、吉茵珂絲的<b>面板和分階段場面還是 12/10～12/13 的資料</b>。先前資料：<a href="https://op.gg/zh-tw/tft/meta-trends/comps">OP.GG</a> 19.1c 白金以上（2026-12-10）、Mobalytics 羈絆與合成表、SeeMeta 解鎖條件、Gamewave 攻略、PTT LoL 板玩家心得、啵緹 YouTube 19.1D 影片（2026-12-09、12-10）；賈克斯分階段場面、裝備、神器取自 OP.GG 營運頁（2026-12-12，最近 72 小時白金以上）。站法：艾希、賈克斯取自啵緹影片，希格斯、燼取自 OP.GG。「國外高手影片怎麼說」整理自 OP.GG Youtuber 趨勢與 YouTube 的影片字幕（2026-12-13 讀）：艾希 ZorbTFT（DxwSUwV0crI）；希格斯 파동TV（slQJ_tSAOrg）、shurkou（XuxBY_KmZGo）；燼 구루루（jZeydouTnDo）、shurkou（8eo9Ab99jcU）；賈克斯 DongGeul（P1KtO69ysa4）、김루윈（G7VplGgksBc）；汎 JakeskiTFT（x9E1JNmMdAs）、구루（20bWKdvGRgY）、난몰라（Io9qbNBcnoc）。括號是 YouTube 影片代碼。每次改版後會變。</p>
 </main>
 <script>
 {
-const N={ashe:'艾希',annie:'安妮',lulu:'露璐',taric:'塔里克',zac:'札克',syndra:'星朵拉',ziggs:'希格斯',yorick:'約瑞科',taliyah:'塔莉雅',vi:'菲艾',jhin:'燼',thresh:'瑟雷西',vladimir:'弗拉迪米爾',mel:'梅爾',galio:'加里歐',ksante:'卡桑帝',nasus:'納瑟斯',lucian:'路西恩',smeech:'斯米奇','renata-glasc':'睿娜妲',katarina:'卡特蓮娜',samira:'煞蜜拉',kobuko:'柯布柯',seraphine:'瑟菈紛',teemo:'提摩',tristana:'崔絲塔娜',garen:'蓋倫',swain:'斯溫',nidalee:'奈德麗',senna:'姍娜',jax:'賈克斯',kennen:'凱能',lillia:'莉莉亞',leona:'雷歐娜',zeri:'婕莉',vayne:'汎',graves:'葛雷夫',pyke:'派克','twisted-fate':'逆命',gnar:'吶兒',olaf:'歐拉夫',karthus:'卡爾瑟斯',braum:'布郎姆',draven:'達瑞文',qiyana:'姬亞娜',evelynn:'伊芙琳',gragas:'古拉格斯',ekko:'艾克',ahri:'阿璃',yuumi:'悠咪',illaoi:'伊羅旖',alistar:'亞歷斯塔',bard:'巴德',locke:'洛克',aurora:'歐羅拉',rell:'銳兒',zoe:'柔依',nunu:'努努和威朗普',kayle:'凱爾',any:'任一前排'};
+const N={ashe:'艾希',annie:'安妮',lulu:'露璐',taric:'塔里克',zac:'札克',syndra:'星朵拉',ziggs:'希格斯',yorick:'約瑞科',taliyah:'塔莉雅',vi:'菲艾',jhin:'燼',thresh:'瑟雷西',vladimir:'弗拉迪米爾',mel:'梅爾',galio:'加里歐',ksante:'卡桑帝',nasus:'納瑟斯',lucian:'路西恩',smeech:'斯米奇','renata-glasc':'睿娜妲',katarina:'卡特蓮娜',samira:'煞蜜拉',kobuko:'柯布柯',seraphine:'瑟菈紛',teemo:'提摩',tristana:'崔絲塔娜',garen:'蓋倫',swain:'斯溫',nidalee:'奈德麗',senna:'姍娜',jax:'賈克斯',kennen:'凱能',lillia:'莉莉亞',leona:'雷歐娜',zeri:'婕莉',vayne:'汎',graves:'葛雷夫',pyke:'派克','twisted-fate':'逆命',gnar:'吶兒',olaf:'歐拉夫',karthus:'卡爾瑟斯',braum:'布郎姆',draven:'達瑞文',qiyana:'姬亞娜',evelynn:'伊芙琳',gragas:'古拉格斯',ekko:'艾克',ahri:'阿璃',yuumi:'悠咪',illaoi:'伊羅旖',alistar:'亞歷斯塔',bard:'巴德',locke:'洛克',aurora:'歐羅拉',rell:'銳兒',zoe:'柔依',nunu:'努努和威朗普',kayle:'凱爾',kaisa:'凱莎',any:'任一前排'};
 const K={sword:['劍','暴風之劍','#d64545'],bow:['弓','反曲弓','#c07800'],rod:['杖','巨型魔棒','#8e5bd8'],tear:['淚','女神之淚','#2f7fe0'],vest:['甲','鎖子甲','#6b7280'],cloak:['篷','負極斗篷','#118a80'],belt:['帶','巨人腰帶','#2f8f3a'],glove:['手','格鬥手套','#d6437f']};
 const KO=['sword','bow','rod','tear','vest','cloak','belt','glove'];
 const I={ie:['無盡之刃','攻擊'],db:['死神之刃','攻擊'],shojin:['精進之矛','回魔'],sterak:['史特拉克手套','坦／戰士'],bt:['嗜血者','吸血'],eon:['夜色緣界','保命'],gsl:['巨人殺手','攻擊'],gunblade:['海克斯科技槍刃','吸血'],
 cg:['皇冠守衛','坦／護盾'],sunfire:['日炎斗篷','坦'],titans:['泰坦的決意','坦／攻擊'],bramble:['刺藤胸甲','坦'],gs:['石像鬼磐核','坦'],pv:['保衛者之誓','坦'],steadfast:['堅定之心','坦'],
 sv:['振奮盔甲','坦／回血'],morello:['黑魔禁書','法術'],flail:['打手連枷','攻擊'],evenshroud:['均等法衣','坦'],wm:['好戰者鎧甲','坦'],nashor:['納什之牙','攻速'],
 aa:['大天使之杖','法術'],guinsoo:['鬼索的狂暴之刃','攻速'],dcap:['死亡之帽','法術'],ionic:['離子星火','坦／減魔抗'],jg:['寶石手套','法術'],
-helm:['適性神盔','回魔'],kraken:['海妖之怒','攻擊'],dclaw:['龍之爪','坦'],qss:['水銀兜帽','防控'],lw:['最後耳語','攻擊'],void:['虛空之杖','法術'],redbuff:['紅Buff','攻速'],hoj:['正義手套','綜合'],thief:['竊賊手套','隨機'],bb:['藍Buff','回魔']};
+helm:['適性神盔','回魔'],kraken:['海妖之怒','攻擊'],dclaw:['龍之爪','坦'],qss:['水銀兜帽','防控'],lw:['最後耳語','攻擊'],void:['虛空之杖','法術'],redbuff:['紅Buff','攻速'],hoj:['正義手套','綜合'],thief:['竊賊手套','隨機'],bb:['藍Buff','回魔'],illbeats:['IllBeats 徽章','徽章']};
 const RC={ie:['sword','glove'],db:['sword','sword'],shojin:['sword','tear'],sterak:['sword','belt'],bt:['sword','cloak'],eon:['sword','vest'],gsl:['sword','bow'],gunblade:['sword','rod'],
 cg:['rod','vest'],sunfire:['vest','belt'],titans:['vest','bow'],bramble:['vest','vest'],gs:['vest','cloak'],pv:['vest','tear'],steadfast:['vest','glove'],
 sv:['belt','tear'],morello:['rod','belt'],flail:['belt','glove'],evenshroud:['belt','cloak'],wm:['belt','belt'],nashor:['belt','bow'],
 aa:['rod','tear'],guinsoo:['rod','bow'],dcap:['rod','rod'],ionic:['rod','cloak'],jg:['rod','glove'],
 helm:['cloak','tear'],kraken:['cloak','bow'],dclaw:['cloak','cloak'],qss:['cloak','glove'],lw:['bow','glove'],void:['bow','tear'],redbuff:['bow','bow'],hoj:['glove','tear'],thief:['glove','glove'],bb:['tear','tear']};
 const T={beach:['海灘流行樂',[3,5,7]],jugg:['重裝戰士',[2,4,6]],swift:['迅捷先鋒',[2,3,4,5]],arc:['奧術大師',[2,4,6]],hyper:['超流行',[2,3,4,5]],choreo:['編舞者',[2,3,4,5]],encore:['安可曲',[2,4]],penta:['殺五社',[3,5,7]],ionic:['Ionic Spark',[3,5,7,10]],edm:['電子舞曲',[2]],classical:['古典樂',[2,4,6]],frontman:['主唱',[2,4,6]],jazz:['爵士樂',[2,3,4]],bodyguard:['保鑣',[2,4,6]],kda:['K/DA',[3,5,7,10]],agent:['經紀人',[2,3,4]],hit:['金曲製造機',[2,4]],slayer:['殺戮者',[2,4,6]],rnb:['R&B',[1,2]],heart:['心鋼之聲',[1,3,5,7]],renegade:['叛徒',[2,3,4,5]],trick:['炫技射手',[2,3,4]],rock:['搖滾樂',[3,4,5,7]],truedmg:['True Damage',[3,5]],illbeats:['IllBeats',[2,3,4]],tango:['探戈',[1]],country:['鄉村音樂',[1]],synth:['合成波',[1]],prodigy:['不世之才',[1]],beat:['節奏大師',[1]]};
-const C={ashe:['beach','swift'],annie:['arc','jugg','ionic'],lulu:['hyper','choreo'],taric:['beach','jugg'],zac:['beach','jugg'],syndra:['beach','choreo'],ziggs:['arc','swift','hyper'],yorick:['jugg','penta'],taliyah:['beach','encore'],vi:['jugg','edm'],jhin:['encore','classical'],thresh:['frontman','classical'],vladimir:['arc','classical'],mel:['arc','rnb'],galio:['frontman','jazz'],ksante:['bodyguard','heart'],nasus:['bodyguard','classical'],lucian:['encore','hit','jazz'],smeech:['slayer','jazz'],'renata-glasc':['choreo','classical'],katarina:['slayer','classical'],samira:['renegade','trick','classical'],kobuko:['frontman','hyper'],seraphine:[],jax:['swift','bodyguard','edm'],kennen:['bodyguard','truedmg'],lillia:['bodyguard','kda'],leona:['bodyguard','kda','agent'],zeri:['swift'],teemo:['hyper'],tristana:['hit','hyper'],garen:['synth','choreo'],swain:['arc','frontman','rock'],nidalee:['choreo'],senna:['hit','truedmg'],vayne:['rock','trick'],graves:['beach','renegade'],pyke:['rock','renegade'],'twisted-fate':['tango','trick'],gnar:['penta','trick'],olaf:['penta','rock','jugg'],draven:['illbeats','trick'],karthus:['penta','arc'],braum:['illbeats','jugg'],qiyana:['truedmg','renegade'],evelynn:['kda','renegade'],gragas:['kda','jugg'],ekko:['truedmg','jugg','prodigy'],ahri:['kda','choreo'],yuumi:['illbeats','encore'],illaoi:['illbeats','frontman'],alistar:['country'],bard:['jazz','swift'],locke:['rock','swift'],aurora:['ionic','renegade'],rell:['rnb','beat'],zoe:['beach','arc'],nunu:['frontman'],kayle:['swift','penta']};
+const C={ashe:['beach','swift'],annie:['arc','jugg','ionic'],lulu:['hyper','choreo'],taric:['beach','jugg'],zac:['beach','jugg'],syndra:['beach','choreo'],ziggs:['arc','swift','hyper'],yorick:['jugg','penta'],taliyah:['beach','encore'],vi:['jugg','edm'],jhin:['encore','classical'],thresh:['frontman','classical'],vladimir:['arc','classical'],mel:['arc','rnb'],galio:['frontman','jazz'],ksante:['bodyguard','heart'],nasus:['bodyguard','classical'],lucian:['encore','hit','jazz'],smeech:['slayer','jazz'],'renata-glasc':['choreo','classical'],katarina:['slayer','classical'],samira:['renegade','trick','classical'],kobuko:['frontman','hyper'],seraphine:[],jax:['swift','bodyguard','edm'],kennen:['bodyguard','truedmg'],lillia:['bodyguard','kda'],leona:['bodyguard','kda','agent'],zeri:['swift'],teemo:['hyper'],tristana:['hit','hyper'],garen:['synth','choreo'],swain:['arc','frontman','rock'],nidalee:['choreo'],senna:['hit','truedmg'],vayne:['rock','trick'],graves:['beach','renegade'],pyke:['rock','renegade'],'twisted-fate':['tango','trick'],gnar:['penta','trick'],olaf:['penta','rock','jugg'],draven:['illbeats','trick'],karthus:['penta','arc'],braum:['illbeats','jugg'],qiyana:['truedmg','renegade'],evelynn:['kda','renegade'],gragas:['kda','jugg'],ekko:['truedmg','jugg','prodigy'],ahri:['kda','choreo'],yuumi:['illbeats','encore'],illaoi:['illbeats','frontman'],alistar:['country'],bard:['jazz','swift'],locke:['rock','swift'],aurora:['ionic','renegade'],rell:['rnb','beat'],zoe:['beach','arc'],nunu:['frontman'],kayle:['swift','penta'],kaisa:['kda','trick']};
 const S={
 ashe:[
 {t:'第 2 階段',lv:'4 級',u:[['ziggs'],['kobuko','坦','tank'],['annie','坦','tank'],['taric','坦','tank']],todo:['2-1 優先解鎖<b>艾希</b>（塔里克拿 2 件裝）和<b>柯布柯</b>（希格斯二星＋1 件裝）','超流行開著（希格斯＋柯布柯）放 10 次技能 → 解鎖<b>露璐</b>','5 級補安妮或露璐；露璐來了就換下柯布柯']},
@@ -872,6 +932,15 @@ S.kayle=[
 {t:'第 4 階段',lv:'8 級・大 D',u:[['kayle','主C','carry'],['yorick','主坦','tank'],['mel','法C','carry'],['locke'],['bard'],['swain','坦','tank'],['olaf','坦','tank'],['galio','坦','tank']],todo:['4-2 升 8，大 D 約 24 次：先找<b>二星凱爾、二星約瑞科</b>（手冊的判斷）','裝備先後：約瑞科石像鬼磐核 → 凱爾三件 → 梅爾虛空之杖（手冊的判斷）','這 8 隻剛好開 8 個羈絆']},
 {t:'9 級',lv:'湊斯米奇',u:[['kayle','主C','carry'],['yorick','主坦','tank'],['mel','法C','carry'],['locke'],['bard'],['swain','坦','tank'],['olaf','坦','tank'],['galio','坦','tank'],['ksante','湊羈絆']],todo:['5-2 升 9，第 9 格先放一隻<b>心鋼之聲</b>：卡桑帝、賽特、慨影任一，一星就行','湊到 9 個羈絆，<b>打完一場</b> → 解鎖<b>斯米奇</b>','羈絆數以遊戲畫面為準']},
 {t:'最終',lv:'9 級',u:[['kayle','主C','carry'],['yorick','主坦','tank'],['mel','法C','carry'],['locke'],['bard'],['swain','坦','tank'],['olaf','坦','tank'],['galio','坦','tank'],['smeech','多的裝']],todo:['斯米奇 7 塊錢，換掉心鋼之聲那隻 → <b>爵士樂 3</b>','斯米奇的裝：夜色緣界、正義手套、史特拉克手套']}];
+{const d=['draven','主C','carry'],k=['kaisa','副C＋徽章','carry'],b=['braum','主坦','tank'],i=['illaoi','坦','tank'],o=['olaf','坦','tank'],w=['swain','坦','tank'],v=['vayne','多的裝','carry'],tf=['twisted-fate'],r=['rell','坦','tank'];
+const IB=['IllBeats',4,[2,3,4]],TR=n=>['炫技射手',n,[2,3,4]],RK=n=>['搖滾樂',n,[3,4,5,7]],JG=['重裝戰士',2,[2,4,6]],FM=['主唱',2,[2,4,6]],KD=n=>['K/DA',n,[3,5,7,10]];
+S.draven=[
+{t:'第 2 階段',lv:'4 級',u:[d,i,o,['gnar','過渡','carry']],todo:['吶兒先幫忙開炫技射手 2，凱莎來了就換掉','<b>達瑞文、布郎姆、凱莎</b>看到就收，不要賣']},
+{t:'第 2 階段後',lv:'5 級',u:[d,k,b,i,o],tr:[IB,TR(2),JG,KD(2),RK(1),['主唱',1,[2,4,6]]],todo:['凱莎掛徽章 → <b>IllBeats 4</b>（沒徽章是 3）','混音器先點物攻 10、生命 8','K/DA 算的是星數，凱莎二星算 2']},
+{t:'第 3 階段',lv:'6 級',u:[d,k,b,i,o,w],tr:[IB,TR(2),JG,FM,KD(2),RK(2)],todo:['3-2 升 6 補<b>斯溫</b> → 主唱 2','存到 <b>50 塊</b>再升 7']},
+{t:'第 4 階段',lv:'7 級・慢 D',u:[d,k,b,i,o,w,v],tr:[IB,TR(3),RK(3),KD(3),JG,FM],todo:['補<b>汎</b> → 炫技射手 3、搖滾樂 3（送煉獄偶像）','慢 D：<b>達瑞文、布郎姆 → 凱莎</b>三星','凱莎三星時 K/DA 3 也會開（算星數）']},
+{t:'第 5 階段',lv:'8 級',u:[d,k,b,i,o,w,v,tf],tr:[IB,TR(4),RK(3),KD(3),JG,FM,['探戈',1,[1]]],todo:['補<b>逆命</b> → <b>炫技射手 4</b>，彈射 1 次變 2 次','逆命一星就好；還沒來先用悠咪頂','接著找二星汎']},
+{t:'最終',lv:'9 級',u:[d,k,b,i,o,w,v,tf,r],tr:[IB,TR(4),RK(3),KD(3),JG,FM,['探戈',1,[1]],['R&B',1,[1,2]],['節奏大師',1,[1]]],todo:['補<b>銳兒</b>，放多的坦裝','沒有銳兒就放<b>悠咪</b>多一個輸出，IllBeats 最高就是 4']}];}
 const BD={
 ashe:{src:'啵緹影片',u:[[1,3,'annie','坦'],[2,1,'taric','坦'],[2,2,'vi','坦'],[2,3,'inst'],[2,4,'zac','坦'],[3,0,'syndra'],[3,1,'inst'],[3,2,'taliyah'],[4,0,'ashe','主C'],[4,1,'lulu','副C'],[4,6,'ziggs']],
  tips:['<b>樂器</b>（海灘流行樂給的，可以拖動）放在艾希、星朵拉、塔莉雅中間，旁邊的海灘流行樂會加攻速、回魔','艾希、露璐擠在左下角，希格斯自己站右下角分散火力','安妮站最前面吸傷害']},
@@ -898,6 +967,8 @@ BD.kayle2={src:'平常站法左右對調（手冊的判斷）',u:[[1,3,'yorick',
  tips:['整排<b>左右對調</b>，讓凱爾離姬亞娜、伊芙琳遠一點','凱爾換到<b>右下角</b>，巴德換到左下角，煉獄偶像換到第 3 排最左邊']};
 BD.vayne={src:'OP.GG 9 級場面＋影片',u:[[1,2,'yorick','坦'],[1,3,'zac','主坦'],[2,2,'olaf','坦'],[2,4,'taric','坦'],[3,2,'pyke'],[3,3,'graves','副C'],[4,0,'gnar'],[4,5,'twisted-fate'],[4,6,'vayne','主C']],
  tips:['啵緹 12/19 的站法不一樣：札克、約瑞科在第 1 排中間，葛雷夫、歐拉夫在第 2 排，<b>汎、派克在第 3 排中間</b>，塔里克在第 3 排最右，逆命、吶兒各站後排兩角','汎放<b>右下角</b>，<b>逆命貼著他</b>（影片：汎和逆命一定要在一起）','札克、約瑞科兩隻硬坦站最前排中間；歐拉夫、塔里克在第 2 排','葛雷夫、派克在第 3 排：葛雷夫會衝進敵人後排，前面要有歐拉夫擋著','吶兒自己站左下角','8 級還沒有逆命，其他位置不變；韓國影片把硬坦放「右數第 2、3 格」，對手主C在右邊時可以往右移']};
+BD.draven={src:'OP.GG 7 級場面＋手冊補 8、9 級',u:[[1,1,'rell','坦'],[1,2,'braum','主坦'],[1,3,'illaoi','坦'],[1,4,'swain','坦'],[1,5,'olaf','坦'],[1,6,'idol'],[4,0,'kaisa','副C'],[4,1,'draven','主C'],[4,5,'twisted-fate'],[4,6,'vayne']],
+ tips:['<b>布郎姆站凱莎、達瑞文這一側</b>，幫兩個主C擋前面','汎自己站<b>右下角</b>分散火力，8 級的逆命站她旁邊','對手有派克、伊芙琳會切後排，就把<b>達瑞文移到右邊</b>，跟凱莎分開（手冊的判斷）','金色那格是搖滾樂的召喚物<b>煉獄偶像</b>，不占人口','7 級還沒有逆命、銳兒，其他位置不變']};
 const D={
 ashe:[['ashe','主C',['db','ie'],['lw','gsl']],['annie','主坦',['gs','cg'],['sv','wm']],['lulu','副C',['shojin','aa'],['bb','dcap']]],
 ziggs:[['ziggs','主C',['guinsoo','flail'],['jg']],['kobuko','主坦',['gs'],['sv','wm','cg']],['seraphine','副C',['void','morello'],['shojin']],['teemo','後期主C',['jg'],['dcap','bb','shojin']]],
@@ -909,7 +980,8 @@ ahri:[['ahri','主C',['shojin','jg'],['dcap']],['yuumi','副C',['void','morello'
 aurora:[['aurora','主C',['flail','jg'],['nashor','dcap','shojin']],['alistar','主坦',['pv','sv'],['gs']],['bard','掛破甲、減療',['void','morello'],['redbuff','shojin']],['pyke','收割',['eon'],['hoj','sterak','bt']],['locke','放一件就好',['thief'],['jg']]]});
 D.yuumi=[['yuumi','主C',['shojin','jg'],['dcap','flail','nashor']],['zac','主坦',['gs','wm','sv'],[]],['taliyah','掛減魔防、減療',['void','morello'],['aa']],['yorick','撿剩的坦裝',[],['sunfire','ionic']],['vi','多的裝',[],['sterak','thief']]];
 D.kayle=[['kayle','主C',['guinsoo','jg','flail'],['dcap','redbuff','gsl']],['yorick','主坦',['gs'],['pv','wm','sv']],['mel','法C',['void'],['morello','shojin']],['smeech','多的裝',[],['eon','hoj','sterak']],['locke','多的裝',[],['jg','hoj','thief']],['bard','輔助輸出',[],['redbuff']],['swain','坦',[],['ionic']]];
-const CN={yuumi:'重裝悠咪',kayle:'凱爾',ashe:'艾希',ziggs:'希格斯',jhin:'燼',jax:'賈克斯',qiyana:'姬亞娜',ahri:'阿璃',aurora:'歐羅拉'};
+D.draven=[['draven','主C',['bb','ie','flail'],['shojin','gsl']],['kaisa','副C',['illbeats','guinsoo','lw'],['redbuff']],['braum','主坦',['gs','sv','cg'],['wm']],['vayne','多的攻擊裝',[],['bt','lw']],['swain','多的坦裝',[],['sunfire','gs']]];
+const CN={draven:'達瑞文凱莎',yuumi:'重裝悠咪',kayle:'凱爾',ashe:'艾希',ziggs:'希格斯',jhin:'燼',jax:'賈克斯',qiyana:'姬亞娜',ahri:'阿璃',aurora:'歐羅拉'};
 const WHO={};for(const [cid,arr] of Object.entries(D))for(const [k,r,c,o] of arr)for(const x of [...c,...o])(WHO[x]??=[]).push(`${CN[cid]}・${N[k]}`);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const cp=k=>`<span class="cp" style="--k:${K[k][2]}"><i>${K[k][0]}</i><img src="img/c_${k}.png" alt="">${K[k][1]}</span>`;
@@ -960,8 +1032,8 @@ function renderCraft(){
 }
 renderCraft();
 document.querySelector('[data-hot]').innerHTML=Object.keys(WHO).filter(it=>RC[it]).sort((a,b)=>WHO[b].length-WHO[a].length).map(it=>rrow(RC[it][0],RC[it][1],it)).join('');
-const ids=['start','ashe','ziggs','jhin','jax','vayne','jinx','qiyana','ahri','aurora','yuumi','kayle','craft','basics'];
-const KEY={1:'start',2:'ashe',3:'ziggs',4:'jhin',5:'jax',6:'vayne',7:'jinx',8:'craft',9:'basics',q:'qiyana',w:'ahri',e:'aurora',r:'yuumi',t:'kayle'};
+const ids=['start','ashe','ziggs','jhin','jax','vayne','jinx','qiyana','ahri','aurora','yuumi','kayle','draven','craft','basics'];
+const KEY={1:'start',2:'ashe',3:'ziggs',4:'jhin',5:'jax',6:'vayne',7:'jinx',8:'craft',9:'basics',q:'qiyana',w:'ahri',e:'aurora',r:'yuumi',t:'kayle',y:'draven'};
 const show=()=>{const h=location.hash.slice(1);let c=ids.includes(h)?h:(()=>{try{return localStorage.getItem('tftTab')}catch(e){return null}})();
   if(!ids.includes(c))c='start';
   for(const s of ids)document.getElementById(s).hidden=s!==c;
